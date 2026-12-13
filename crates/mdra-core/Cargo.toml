@@ -1,0 +1,15 @@
+[package]
+name = "mdra-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+description = "Medical Device Risk Assessment rules: risk, progress, findings, and the HTML report."
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

@@ -1,0 +1,57 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.95.0
+        with:
+          components: rustfmt, clippy
+          targets: wasm32-unknown-unknown
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: fmt
+        run: cargo fmt --all --check
+      - name: clippy
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: cargo test
+        run: cargo test --workspace
+      - name: wasm-bindgen
+        run: cargo install wasm-bindgen-cli --version 0.2.100 --locked
+      - name: wasm package and single-file dashboard
+        run: bash scripts/build-web.sh
+      - name: node dependencies
+        run: npm ci
+      - name: characterization tests
+        run: npm run test:char
+      - name: wasm parity tests
+        run: npm run test:wasm
+      - name: disclaimer wording
+        run: python3 scripts/check_disclaimer.py
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.95.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: install scanners
+        run: |
+          cargo install cargo-audit --locked --version 0.23.0
+          cargo install cargo-deny --locked --version 0.22.3
+      - name: cargo audit
+        run: cargo audit
+      - name: cargo deny
+        run: cargo deny check
+      - name: npm audit
+        run: |
+          npm ci
+          npm audit --audit-level=moderate

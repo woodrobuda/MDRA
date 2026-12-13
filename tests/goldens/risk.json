@@ -1,0 +1,5762 @@
+[
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "",
+    "flags": 0,
+    "label": "—",
+    "className": "badge badge-blue",
+    "row": null,
+    "col": null
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "",
+    "flags": 1,
+    "label": "—",
+    "className": "badge badge-blue",
+    "row": null,
+    "col": null
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "",
+    "flags": 2,
+    "label": "—",
+    "className": "badge badge-blue",
+    "row": null,
+    "col": null
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "",
+    "flags": 3,
+    "label": "—",
+    "className": "badge badge-blue",
+    "row": null,
+    "col": null
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "",
+    "flags": 4,
+    "label": "—",
+    "className": "badge badge-blue",
+    "row": null,
+    "col": null
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "",
+    "flags": 5,
+    "label": "—",
+    "className": "badge badge-blue",
+    "row": null,
+    "col": null
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "",
+    "flags": 6,
+    "label": "—",
+    "className": "badge badge-blue",
+    "row": null,
+    "col": null
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "",
+    "flags": 7,
+    "label": "—",
+    "className": "badge badge-blue",
+    "row": null,
+    "col": null
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "",
+    "flags": 9,
+    "label": "—",
+    "className": "badge badge-blue",
+    "row": null,
+    "col": null
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Low",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Low",
+    "flags": 1,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Low",
+    "flags": 2,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Low",
+    "flags": 3,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Low",
+    "flags": 4,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Low",
+    "flags": 5,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Low",
+    "flags": 6,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Low",
+    "flags": 7,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Low",
+    "flags": 9,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "",
+    "flags": 1,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "",
+    "flags": 2,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "",
+    "flags": 3,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "",
+    "flags": 4,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "",
+    "flags": 5,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "",
+    "flags": 6,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "",
+    "flags": 7,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "",
+    "flags": 9,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 1,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 2,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 3,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 4,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 5,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 6,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 7,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 9,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "",
+    "integ": "High",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "",
+    "flags": 1,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "",
+    "flags": 2,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "",
+    "flags": 3,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "",
+    "flags": 4,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "",
+    "flags": 5,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "",
+    "flags": 6,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "",
+    "flags": 7,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "",
+    "flags": 9,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Low",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Low",
+    "flags": 1,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Low",
+    "flags": 2,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Low",
+    "flags": 3,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Low",
+    "flags": 4,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Low",
+    "flags": 5,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Low",
+    "flags": 6,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Low",
+    "flags": 7,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Low",
+    "flags": 9,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "",
+    "flags": 1,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "",
+    "flags": 2,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "",
+    "flags": 3,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "",
+    "flags": 4,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "",
+    "flags": 5,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "",
+    "flags": 6,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "",
+    "flags": 7,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "",
+    "flags": 9,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 1,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 3,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 2,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 3,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 3,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 4,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 5,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 3,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 6,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 7,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 9,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 3,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Low",
+    "integ": "High",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Low",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Low",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Low",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Low",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Low",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Low",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Low",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Low",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Low",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "V.LOW",
+    "className": "badge badge-teal",
+    "row": 2,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "LOW",
+    "className": "badge badge-green",
+    "row": 2,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 2,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 2,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 2,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "Moderate",
+    "integ": "High",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Low",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Low",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Low",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Low",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Low",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Low",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Low",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Low",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Low",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Low",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Low",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Low",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "Moderate",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Low",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "Moderate",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "High",
+    "flags": 0,
+    "label": "L-MOD",
+    "className": "badge badge-blue",
+    "row": 0,
+    "col": 0
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "High",
+    "flags": 1,
+    "label": "MODERATE",
+    "className": "badge badge-amber",
+    "row": 0,
+    "col": 1
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "High",
+    "flags": 2,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "High",
+    "flags": 3,
+    "label": "HIGH",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 2
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "High",
+    "flags": 4,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "High",
+    "flags": 5,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 3
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "High",
+    "flags": 6,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "High",
+    "flags": 7,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  },
+  {
+    "conf": "High",
+    "integ": "High",
+    "avail": "High",
+    "flags": 9,
+    "label": "CRITICAL",
+    "className": "badge badge-red",
+    "row": 0,
+    "col": 4
+  }
+]

@@ -1,0 +1,16 @@
+MDRA
+Copyright 2026 Roy Woods
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+legacy/mdra-dashboard.html is the original single-file dashboard published by
+Roy Woods (https://substack.com/@woodrobuda/note/p-200518191) and is stored
+byte-for-byte. SHA-256:
+92e555354d8ba40cd9659e0b53a0df82baa6756aff1a5b83de96119e92dc50c4
+
+The optional advisory AI layer adapts the read-only companion design from
+woodrobuda/riaguard (Apache-2.0, Copyright 2026 Roy Woods).
+
+MDRA is educational decision-support for device cybersecurity workflow. It is
+not a regulatory determination, not a certification, and not a substitute for
+review by qualified security, clinical, privacy, or legal personnel.

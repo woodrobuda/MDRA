@@ -1,0 +1,872 @@
+<!-- Copyright 2026 Roy Woods -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Educational decision-support. Not a regulatory determination. The rules run in WebAssembly. AI is a separate companion and is off unless that process is started. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medical Device Risk Assessment Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f0f2f5; --bg-white:#ffffff; --bg-panel:#f7f9fc; --bg-field:#f0f3f7;
+    --border:#dce3ed; --border-dark:#c2cedc;
+    --text-primary:#1a2434; --text-sec:#4a607a; --text-muted:#8fa3ba; --text-mono:#2d6a9f;
+    --teal:#0d7c7c; --teal-light:#e6f4f4; --teal-mid:#1a9e9e;
+    --blue:#1a5fa8; --blue-light:#e8f0fb;
+    --amber:#c47a00; --amber-light:#fff8e6;
+    --red:#c0392b; --red-light:#fdf0ee;
+    --green:#1a7a4a; --green-light:#e8f5ee;
+    --purple:#6b3fa0; --purple-light:#f3eeff; --slate:#34495e;
+    --ph1:#1a5fa8; --ph2:#0d7c7c; --ph3:#c47a00; --ph4:#6b3fa0; --ph5:#c0392b; --ph6:#1a7a4a;
+    --shadow-sm:0 1px 3px rgba(0,0,0,0.07),0 1px 2px rgba(0,0,0,0.05);
+    --shadow-md:0 4px 12px rgba(0,0,0,0.08),0 2px 4px rgba(0,0,0,0.05);
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text-primary); font-family:'DM Sans',sans-serif; font-weight:300; min-height:100vh; }
+
+  header { background:var(--bg-white); border-bottom:1px solid var(--border); box-shadow:var(--shadow-sm); position:sticky; top:0; z-index:100; }
+  .header-top { display:flex; align-items:center; justify-content:space-between; padding:14px 32px; border-bottom:1px solid var(--border); gap:16px; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:14px; }
+  .brand-mark { width:46px; height:46px; background:linear-gradient(135deg,var(--teal),var(--blue)); border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:22px; box-shadow:0 2px 8px rgba(13,124,124,0.25); flex-shrink:0; }
+  .brand-text h1 { font-family:'Syne',sans-serif; font-weight:700; font-size:17px; letter-spacing:-0.3px; }
+  .brand-text p { font-family:'DM Mono',monospace; font-size:10px; color:var(--text-muted); letter-spacing:1px; text-transform:uppercase; margin-top:2px; }
+  .header-meta { display:flex; gap:22px; align-items:center; }
+  .meta-chip { text-align:right; }
+  .meta-chip .mc-label { font-family:'DM Mono',monospace; font-size:9px; color:var(--text-muted); letter-spacing:1px; text-transform:uppercase; }
+  .meta-chip .mc-val { font-family:'DM Mono',monospace; font-size:12px; color:var(--text-mono); margin-top:2px; }
+  .toolbar { display:flex; gap:6px; align-items:center; }
+
+  .phase-nav { display:flex; overflow-x:auto; padding:0 32px; scrollbar-width:none; gap:0; }
+  .phase-nav::-webkit-scrollbar { display:none; }
+  .phase-tab { display:flex; align-items:center; gap:8px; padding:11px 18px; cursor:pointer; border:none; background:transparent; color:var(--text-muted); font-family:'Syne',sans-serif; font-size:12px; font-weight:600; letter-spacing:0.5px; text-transform:uppercase; border-bottom:3px solid transparent; transition:all 0.2s; white-space:nowrap; }
+  .phase-tab:hover { color:var(--text-primary); }
+  .phase-tab.active { color:var(--text-primary); }
+  .phase-tab[data-phase="1"].active { border-bottom-color:var(--ph1); }
+  .phase-tab[data-phase="2"].active { border-bottom-color:var(--ph2); }
+  .phase-tab[data-phase="3"].active { border-bottom-color:var(--ph3); }
+  .phase-tab[data-phase="4"].active { border-bottom-color:var(--ph4); }
+  .phase-tab[data-phase="5"].active { border-bottom-color:var(--ph5); }
+  .phase-tab[data-phase="6"].active { border-bottom-color:var(--ph6); }
+  .ph-num { width:20px; height:20px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:10px; font-weight:800; flex-shrink:0; color:#fff; }
+  .phase-tab[data-phase="1"] .ph-num { background:var(--ph1); }
+  .phase-tab[data-phase="2"] .ph-num { background:var(--ph2); }
+  .phase-tab[data-phase="3"] .ph-num { background:var(--ph3); }
+  .phase-tab[data-phase="4"] .ph-num { background:var(--ph4); }
+  .phase-tab[data-phase="5"] .ph-num { background:var(--ph5); }
+  .phase-tab[data-phase="6"] .ph-num { background:var(--ph6); }
+  .ph-dot { width:7px; height:7px; border-radius:50%; background:var(--border-dark); flex-shrink:0; transition:background 0.3s; }
+  .ph-dot.complete { background:var(--green); }
+  .ph-dot.active-dot { background:var(--amber); animation:pulse 1.6s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.35} }
+
+  main { max-width:1360px; margin:0 auto; padding:24px 32px; }
+
+  .progress-strip { background:var(--bg-white); border:1px solid var(--border); border-radius:10px; padding:14px 20px; margin-bottom:22px; display:flex; align-items:center; gap:16px; box-shadow:var(--shadow-sm); flex-wrap:wrap; }
+  .progress-label { font-family:'DM Mono',monospace; font-size:10px; color:var(--text-muted); letter-spacing:1px; text-transform:uppercase; white-space:nowrap; }
+  .phase-dots-progress { display:flex; gap:6px; align-items:center; }
+  .pdp-item { display:flex; align-items:center; gap:4px; }
+  .pdp-dot { width:10px; height:10px; border-radius:50%; background:var(--border); transition:background 0.4s; }
+  .pdp-dot.done { background:var(--green); }
+  .progress-track { flex:1; min-width:120px; height:5px; background:var(--bg-field); border-radius:3px; overflow:hidden; }
+  .progress-fill { height:100%; background:linear-gradient(90deg,var(--teal),var(--blue)); border-radius:3px; transition:width 0.5s ease; }
+  .progress-pct { font-family:'DM Mono',monospace; font-size:13px; color:var(--text-mono); font-weight:500; white-space:nowrap; }
+  .computed-risk { display:flex; align-items:center; gap:8px; padding-left:16px; border-left:1px solid var(--border); white-space:nowrap; }
+  .computed-risk .cr-label { font-family:'DM Mono',monospace; font-size:9px; color:var(--text-muted); letter-spacing:1px; text-transform:uppercase; }
+
+  .phase-panel { display:none; animation:slideUp 0.25s ease; }
+  .phase-panel.active { display:block; }
+  @keyframes slideUp { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
+
+  .phase-header { display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:20px; padding-bottom:16px; border-bottom:1px solid var(--border); gap:12px; flex-wrap:wrap; }
+  .phase-title-group { display:flex; align-items:center; gap:14px; }
+  .phase-icon-box { width:44px; height:44px; border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:20px; flex-shrink:0; }
+  .pib1{background:var(--blue-light)} .pib2{background:var(--teal-light)} .pib3{background:var(--amber-light)} .pib4{background:var(--purple-light)} .pib5{background:var(--red-light)} .pib6{background:var(--green-light)}
+  .phase-title-group h2 { font-family:'Syne',sans-serif; font-weight:700; font-size:20px; letter-spacing:-0.3px; }
+  .phase-title-group p { font-size:12px; color:var(--text-muted); margin-top:3px; }
+  .phase-actions { display:flex; gap:8px; }
+
+  .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .grid-3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px; }
+
+  .card { background:var(--bg-white); border:1px solid var(--border); border-radius:10px; padding:18px; box-shadow:var(--shadow-sm); }
+  .card-title { font-family:'DM Mono',monospace; font-size:9px; color:var(--text-muted); letter-spacing:2px; text-transform:uppercase; margin-bottom:16px; display:flex; align-items:center; gap:10px; }
+  .card-title::after { content:''; flex:1; height:1px; background:var(--border); }
+
+  .field-group { margin-bottom:13px; }
+  .field-group label { display:block; font-family:'DM Mono',monospace; font-size:9px; color:var(--text-sec); letter-spacing:1px; text-transform:uppercase; margin-bottom:5px; }
+  .field-group .required::after { content:' *'; color:var(--red); }
+  input[type="text"],input[type="date"],input[type="number"],select,textarea {
+    width:100%; background:var(--bg-field); border:1px solid var(--border); border-radius:6px; color:var(--text-primary);
+    padding:8px 11px; font-family:'DM Sans',sans-serif; font-size:13px; font-weight:300; outline:none; transition:border-color 0.2s,box-shadow 0.2s;
+  }
+  input:focus,select:focus,textarea:focus { border-color:var(--teal); box-shadow:0 0 0 3px rgba(13,124,124,0.08); background:#fff; }
+  input::placeholder,textarea::placeholder { color:var(--text-muted); }
+  textarea { resize:vertical; min-height:72px; }
+
+  .checklist { list-style:none; }
+  .checklist li { display:flex; align-items:flex-start; gap:10px; padding:8px 0; border-bottom:1px solid var(--bg-field); font-size:13px; color:var(--text-sec); transition:color 0.2s; }
+  .checklist li:last-child { border-bottom:none; }
+  .checklist li.checked { color:var(--green); }
+  .checklist input[type="checkbox"] { width:15px; height:15px; flex-shrink:0; margin-top:2px; cursor:pointer; accent-color:var(--teal); }
+
+  .badge { display:inline-flex; align-items:center; padding:3px 9px; border-radius:20px; font-family:'DM Mono',monospace; font-size:9px; letter-spacing:0.8px; text-transform:uppercase; font-weight:500; }
+  .badge-green{background:var(--green-light);color:var(--green);border:1px solid #b8dfc8}
+  .badge-amber{background:var(--amber-light);color:var(--amber);border:1px solid #f5d88a}
+  .badge-red{background:var(--red-light);color:var(--red);border:1px solid #f0b8b0}
+  .badge-blue{background:var(--blue-light);color:var(--blue);border:1px solid #b0cef0}
+  .badge-purple{background:var(--purple-light);color:var(--purple);border:1px solid #c8b0e8}
+  .badge-teal{background:var(--teal-light);color:var(--teal);border:1px solid #9dd8d8}
+
+  .btn { padding:8px 16px; border-radius:6px; font-family:'Syne',sans-serif; font-weight:600; font-size:12px; letter-spacing:0.5px; cursor:pointer; border:none; transition:all 0.18s; }
+  .btn-primary{background:var(--teal);color:#fff} .btn-primary:hover{background:var(--teal-mid);box-shadow:0 2px 8px rgba(13,124,124,0.3)}
+  .btn-secondary{background:var(--bg-field);border:1px solid var(--border);color:var(--text-sec)} .btn-secondary:hover{border-color:var(--teal);color:var(--teal)}
+  .btn-success{background:var(--green);color:#fff} .btn-success:hover{background:#22915a}
+  .btn-demo{background:var(--purple);color:#fff} .btn-demo:hover{background:#7d4ec0;box-shadow:0 2px 8px rgba(107,63,160,0.3)}
+  .btn-danger{background:var(--red);color:#fff} .btn-danger:hover{background:#d44}
+  .btn-sm{padding:6px 12px;font-size:11px}
+  .btn-xs{padding:3px 8px;font-size:10px}
+
+  .risk-matrix { display:grid; grid-template-columns:repeat(5,1fr); gap:4px; }
+  .matrix-cell { height:38px; border-radius:5px; display:flex; align-items:center; justify-content:center; font-family:'DM Mono',monospace; font-size:9px; font-weight:500; cursor:pointer; transition:transform 0.12s,box-shadow 0.12s; border:2px solid transparent; letter-spacing:0.5px; }
+  .matrix-cell:hover { transform:scale(1.06); box-shadow:var(--shadow-sm); }
+  .matrix-cell.selected { border-color:var(--text-primary); transform:scale(1.06); box-shadow:var(--shadow-md); }
+  .matrix-cell.computed { outline:2px dashed var(--text-primary); outline-offset:1px; }
+  .risk-vl{background:#d4f0e0;color:#1a5c38} .risk-low{background:#c8ecd4;color:#1a5c38} .risk-lm{background:#fef3c7;color:#78450a}
+  .risk-med{background:#fed7aa;color:#7c2d12} .risk-high{background:#fecaca;color:#7f1d1d} .risk-crit{background:#f87171;color:#450a0a}
+
+  .status-row { display:flex; gap:12px; margin-bottom:18px; flex-wrap:wrap; }
+  .status-card { flex:1; min-width:100px; background:var(--bg-white); border:1px solid var(--border); border-radius:10px; padding:12px 16px; text-align:center; box-shadow:var(--shadow-sm); }
+  .status-card .sc-val { font-family:'Syne',sans-serif; font-weight:800; font-size:28px; }
+  .status-card .sc-label { font-family:'DM Mono',monospace; font-size:9px; color:var(--text-muted); letter-spacing:1px; text-transform:uppercase; margin-top:3px; }
+
+  .sec-domain { background:var(--bg-panel); border:1px solid var(--border); border-radius:8px; padding:12px 14px; margin-bottom:10px; }
+  .sec-domain-name { font-family:'DM Mono',monospace; font-size:9px; color:var(--text-sec); letter-spacing:1.2px; text-transform:uppercase; margin-bottom:10px; padding-bottom:6px; border-bottom:1px solid var(--border); }
+  .sec-row { display:flex; align-items:center; justify-content:space-between; padding:5px 0; font-size:12px; color:var(--text-sec); border-bottom:1px solid var(--bg-field); gap:8px; }
+  .sec-row:last-child { border-bottom:none; }
+  .sec-toggle { display:flex; gap:4px; flex-shrink:0; }
+  .sec-btn { padding:2px 8px; border-radius:4px; font-size:9px; font-weight:600; cursor:pointer; border:1px solid var(--border); background:var(--bg-white); color:var(--text-muted); font-family:'DM Mono',monospace; transition:all 0.15s; letter-spacing:0.5px; }
+  .sec-btn.yes.active{background:var(--green-light);border-color:#9dd8b8;color:var(--green)}
+  .sec-btn.no.active{background:var(--red-light);border-color:#f0b8b0;color:var(--red)}
+  .sec-btn.na.active{background:var(--bg-field);border-color:var(--border-dark);color:var(--text-sec)}
+
+  .framework-tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+  .ftag { padding:3px 9px; border-radius:4px; font-family:'DM Mono',monospace; font-size:10px; border:1px solid var(--border); background:var(--bg-field); color:var(--text-sec); cursor:pointer; transition:all 0.15s; letter-spacing:0.5px; }
+  .ftag.active-tag { background:var(--blue-light); border-color:#90baf0; color:var(--blue); }
+
+  .tvec { padding:4px 10px; border-radius:4px; font-size:11px; cursor:pointer; background:var(--bg-field); border:1px solid var(--border); color:var(--text-sec); font-family:'DM Sans',sans-serif; transition:all 0.15s; font-weight:400; }
+  .tvec.t-active { background:var(--amber-light); border-color:#f5c060; color:var(--amber); }
+
+  .timeline { position:relative; padding-left:22px; }
+  .timeline::before { content:''; position:absolute; left:7px; top:0; bottom:0; width:1px; background:var(--border); }
+  .tl-item { position:relative; padding:0 0 16px 16px; }
+  .tl-item::before { content:''; position:absolute; left:-7px; top:5px; width:9px; height:9px; border-radius:50%; background:var(--border-dark); border:2px solid var(--bg-white); }
+  .tl-item.tl-done::before { background:var(--green); }
+  .tl-item.tl-active::before { background:var(--amber); animation:pulse 1.6s infinite; }
+  .tl-date { font-family:'DM Mono',monospace; font-size:9px; color:var(--text-muted); letter-spacing:0.8px; }
+  .tl-event { font-size:12px; color:var(--text-sec); margin-top:2px; }
+
+  .monitor-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+  .monitor-item { background:var(--bg-panel); border:1px solid var(--border); border-radius:8px; padding:10px 12px; }
+  .mi-label { font-family:'DM Mono',monospace; font-size:9px; color:var(--text-muted); letter-spacing:1px; text-transform:uppercase; margin-bottom:5px; }
+  .mi-status { display:flex; align-items:center; gap:6px; font-size:12px; color:var(--text-sec); }
+  .dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+  .dot-green{background:var(--green);box-shadow:0 0 5px rgba(26,122,74,0.4)}
+  .dot-amber{background:var(--amber);box-shadow:0 0 5px rgba(196,122,0,0.4);animation:pulse 2s infinite}
+  .dot-red{background:var(--red);box-shadow:0 0 5px rgba(192,57,43,0.4)}
+  .dot-gray{background:var(--border-dark)}
+
+  .poam-header-row,.poam-row { display:grid; grid-template-columns:60px 1fr 110px 110px 90px 100px 30px; gap:8px; align-items:center; }
+  .poam-header-row { padding:6px 8px; background:var(--bg-panel); border-radius:6px; margin-bottom:6px; }
+  .poam-hcell { font-family:'DM Mono',monospace; font-size:9px; color:var(--text-muted); letter-spacing:1px; text-transform:uppercase; }
+  .poam-row { padding:6px 0; border-bottom:1px solid var(--bg-field); }
+  .poam-id { font-family:'DM Mono',monospace; font-size:11px; color:var(--text-muted); }
+  .row-del { background:none; border:none; color:var(--text-muted); cursor:pointer; font-size:14px; padding:2px; }
+  .row-del:hover { color:var(--red); }
+
+  hr.sec-div { border:none; border-top:1px solid var(--border); margin:14px 0; }
+
+  .toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(80px); background:var(--text-primary); color:#fff; padding:11px 22px; border-radius:8px; font-family:'DM Sans',sans-serif; font-size:13px; box-shadow:var(--shadow-md); opacity:0; transition:all 0.3s; z-index:1000; }
+  .toast.show { transform:translateX(-50%) translateY(0); opacity:1; }
+
+  footer { background:var(--bg-white); border-top:1px solid var(--border); padding:12px 32px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  footer p { font-family:'DM Mono',monospace; font-size:9px; color:var(--text-muted); letter-spacing:0.8px; }
+  .nav-btns { display:flex; gap:8px; }
+
+  @media (max-width:900px) {
+    .grid-3{grid-template-columns:1fr 1fr} .grid-2{grid-template-columns:1fr} .monitor-grid{grid-template-columns:1fr 1fr}
+    main,.header-top,footer{padding-left:16px;padding-right:16px} .phase-nav{padding:0 16px}
+  }
+  @media (max-width:600px) {
+    .grid-3{grid-template-columns:1fr} .monitor-grid{grid-template-columns:1fr} .header-meta{display:none}
+    .poam-header-row,.poam-row{grid-template-columns:50px 1fr 80px 70px 30px}
+    .poam-row>*:nth-child(5),.poam-row>*:nth-child(6),.poam-header-row>*:nth-child(5),.poam-header-row>*:nth-child(6){display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <div class="brand">
+      <div class="brand-mark">🏥</div>
+      <div class="brand-text">
+        <h1>Medical Device Risk Assessment Dashboard</h1>
+        <p>HIPAA · NIST CSF · ISO 27001 · Joint Commission · NIST 800-30</p>
+      </div>
+    </div>
+    <div class="header-meta">
+      <div class="meta-chip"><div class="mc-label">Assessment ID</div><div class="mc-val" id="assessmentId">MDRA-2026----</div></div>
+      <div class="meta-chip"><div class="mc-label">Organization</div><div class="mc-val" id="orgDisplay">Not Set</div></div>
+      <div class="meta-chip"><div class="mc-label">Status</div><div class="mc-val"><span class="badge badge-amber" id="overallStatus">NOT STARTED</span></div></div>
+    </div>
+    <div class="toolbar">
+      <button class="btn btn-demo btn-sm" onclick="loadDemo()">⚡ Load Demo Data</button>
+      <button class="btn btn-secondary btn-sm" onclick="saveJSON()">💾 Save</button>
+      <button class="btn btn-secondary btn-sm" onclick="document.getElementById('fileLoad').click()">📂 Load</button>
+      <button class="btn btn-secondary btn-sm" onclick="exportReport()">📄 Report</button>
+      <button class="btn btn-danger btn-sm" onclick="resetAll()">🗑 Clear</button>
+      <input type="file" id="fileLoad" accept=".json" style="display:none" onchange="loadJSON(event)">
+    </div>
+  </div>
+
+  <nav class="phase-nav">
+    <button class="phase-tab active" data-phase="1" onclick="switchPhase(1)"><span class="ph-num">1</span>Inventory &amp; Classification<span class="ph-dot active-dot" id="dot-1"></span></button>
+    <button class="phase-tab" data-phase="2" onclick="switchPhase(2)"><span class="ph-num">2</span>Security Questionnaire<span class="ph-dot" id="dot-2"></span></button>
+    <button class="phase-tab" data-phase="3" onclick="switchPhase(3)"><span class="ph-num">3</span>Risk Assessment<span class="ph-dot" id="dot-3"></span></button>
+    <button class="phase-tab" data-phase="4" onclick="switchPhase(4)"><span class="ph-num">4</span>Authorization &amp; Governance<span class="ph-dot" id="dot-4"></span></button>
+    <button class="phase-tab" data-phase="5" onclick="switchPhase(5)"><span class="ph-num">5</span>Remediation Tracking<span class="ph-dot" id="dot-5"></span></button>
+    <button class="phase-tab" data-phase="6" onclick="switchPhase(6)"><span class="ph-num">6</span>Continuous Monitoring<span class="ph-dot" id="dot-6"></span></button>
+  </nav>
+</header>
+
+<main>
+  <div class="progress-strip">
+    <span class="progress-label">Completion</span>
+    <div class="phase-dots-progress" id="phaseDots"></div>
+    <div class="progress-track"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+    <span class="progress-pct" id="progressPct">0%</span>
+    <div class="computed-risk">
+      <span class="cr-label">Computed Risk</span>
+      <span class="badge badge-blue" id="computedRisk">—</span>
+    </div>
+  </div>
+
+  <!-- PHASE 1 -->
+  <div class="phase-panel active" id="phase-1">
+    <div class="phase-header">
+      <div class="phase-title-group"><div class="phase-icon-box pib1">🔍</div><div><h2>Phase 1 — Inventory &amp; Classification</h2><p>Device identification, ownership, connectivity type, and PHI exposure mapping</p></div></div>
+      <div class="phase-actions"><button class="btn btn-secondary btn-sm" onclick="clearPhase(1)">Reset</button><button class="btn btn-primary btn-sm" onclick="markPhaseComplete(1)">✓ Complete</button></div>
+    </div>
+    <div class="grid-2" style="margin-bottom:16px;">
+      <div class="card">
+        <div class="card-title">Device Identity</div>
+        <div class="grid-2">
+          <div class="field-group"><label class="required">Device Name / Model</label><input type="text" id="deviceName" placeholder="e.g., GE CARESCAPE B650"></div>
+          <div class="field-group"><label class="required">Manufacturer</label><input type="text" id="manufacturer" placeholder="e.g., GE Healthcare"></div>
+          <div class="field-group"><label>Asset / Barcode Tag</label><input type="text" id="assetTag" placeholder="e.g., ASSET-20240312-004"></div>
+          <div class="field-group"><label>FDA 510(k) / De Novo #</label><input type="text" id="fdaNum" placeholder="e.g., K221105"></div>
+          <div class="field-group"><label>Software Version</label><input type="text" id="swVersion" placeholder="e.g., v5.2.1"></div>
+          <div class="field-group"><label>Firmware Version</label><input type="text" id="fwVersion" placeholder="e.g., FW-2.4.0"></div>
+          <div class="field-group"><label>Operating System / Platform</label><input type="text" id="osVersion" placeholder="e.g., Windows 10 IoT LTSC 2021"></div>
+          <div class="field-group"><label>End-of-Support Date</label><input type="date" id="eosDate"></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">Organization &amp; Ownership</div>
+        <div class="grid-2">
+          <div class="field-group"><label class="required">Healthcare Organization</label><input type="text" id="orgName" placeholder="e.g., Memorial Health System"></div>
+          <div class="field-group"><label>Entity Type</label><select id="entityType"><option value="">Select...</option><option>Covered Entity (CE)</option><option>Business Associate (BA)</option><option>CE + BA (Hybrid)</option><option>Health Plan</option><option>Clearinghouse</option></select></div>
+          <div class="field-group"><label class="required">Facility / Campus</label><input type="text" id="facility" placeholder="e.g., Main Campus, North Tower"></div>
+          <div class="field-group"><label>Department / Unit</label><input type="text" id="dept" placeholder="e.g., ICU, Radiology, NICU"></div>
+          <div class="field-group"><label>Clinical Engineering POC</label><input type="text" id="clinEngPoc" placeholder="Name / Contact"></div>
+          <div class="field-group"><label>Information Security POC</label><input type="text" id="isoPoc" placeholder="Name / Contact"></div>
+          <div class="field-group"><label>Clinical / Department Owner</label><input type="text" id="clinOwner" placeholder="Name / Title"></div>
+          <div class="field-group"><label>Assessment Initiated</label><input type="date" id="initDate"></div>
+        </div>
+      </div>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-title">Connectivity &amp; Integration</div>
+        <div class="field-group"><label class="required">Network Connectivity</label><select id="connectivity"><option value="">Select...</option><option>Networked – Wired (Ethernet)</option><option>Networked – Wireless (802.11)</option><option>Networked – Bluetooth / BLE</option><option>Networked – Cellular / LTE</option><option>Standalone (Air-Gapped)</option><option>Offline – Manual Entry Only</option></select></div>
+        <div class="field-group"><label>EHR / System Integration</label><select id="ehrIntegration"><option value="">Select...</option><option>HL7 v2.x → Epic</option><option>HL7 v2.x → Oracle Health (Cerner)</option><option>HL7 FHIR R4</option><option>DICOM</option><option>HL7 + DICOM (Both)</option><option>Proprietary API / SDK</option><option>No EHR Integration</option></select></div>
+        <div class="field-group"><label>Network Segment / VLAN</label><input type="text" id="vlan" placeholder="e.g., VLAN 150 – BioMed"></div>
+        <div class="field-group"><label>IP Address (if static)</label><input type="text" id="ipAddr" placeholder="e.g., 10.x.x.x"></div>
+        <div class="field-group"><label>Remote Service Access Required?</label><select id="remoteAccess"><option value="">Select...</option><option>Yes – Vendor Remote Access</option><option>Yes – Internal Remote Access</option><option>No Remote Access</option></select></div>
+      </div>
+      <div class="card">
+        <div class="card-title">PHI / PII &amp; Data Risk</div>
+        <div class="field-group"><label class="required">Data Sensitivity Level</label><select id="dataSensitivity"><option value="">Select...</option><option>HIGH – PHI Stored &amp; Transmitted</option><option>MODERATE – PHI Transmitted Only</option><option>LOW – De-identified / Aggregate</option><option>NONE – No PHI/PII Involved</option></select></div>
+        <div class="field-group"><label>Data at Rest Encryption</label><select id="encRest"><option value="">Select...</option><option>AES-256 (FIPS 140-2 Validated)</option><option>AES-128</option><option>Vendor Proprietary</option><option>None / Unknown</option></select></div>
+        <div class="field-group"><label>Data in Transit Encryption</label><select id="encTransit"><option value="">Select...</option><option>TLS 1.3</option><option>TLS 1.2</option><option>TLS 1.1 / 1.0 (Deprecated)</option><option>Unencrypted</option><option>Unknown</option></select></div>
+        <div class="field-group"><label>Authentication Method</label><select id="authMethod"><option value="">Select...</option><option>Smart Card / Badge (PIV)</option><option>MFA (Software / Hardware Token)</option><option>SSO – Identity Provider</option><option>Username + Password Only</option><option>Shared / Generic Account</option><option>No Authentication</option></select></div>
+        <div class="field-group"><label>BAA in Place with Vendor?</label><select id="baaStatus"><option value="">Select...</option><option>Yes – Fully Executed BAA</option><option>In Progress – Pending Signature</option><option>No – Required</option><option>No – Not Required</option></select></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Intake Checklist</div>
+        <ul class="checklist" id="cl-intake"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- PHASE 2 -->
+  <div class="phase-panel" id="phase-2">
+    <div class="phase-header">
+      <div class="phase-title-group"><div class="phase-icon-box pib2">📋</div><div><h2>Phase 2 — Vendor Security Questionnaire</h2><p>MDS² / HSCC questionnaire, SBOM collection, CVE disclosure, and vendor capability gap analysis</p></div></div>
+      <div class="phase-actions"><button class="btn btn-secondary btn-sm" onclick="clearPhase(2)">Reset</button><button class="btn btn-primary btn-sm" onclick="markPhaseComplete(2)">✓ Complete</button></div>
+    </div>
+    <div class="grid-2" style="margin-bottom:16px;">
+      <div class="card">
+        <div class="card-title">Questionnaire Status</div>
+        <div class="grid-2">
+          <div class="field-group"><label class="required">Request Sent Date</label><input type="date" id="qRequestDate"></div>
+          <div class="field-group"><label>Response Received Date</label><input type="date" id="qReceivedDate"></div>
+          <div class="field-group"><label>Questionnaire Format</label><select id="qFormat"><option value="">Select...</option><option>HSCC / H-ISAC MDS² 2019</option><option>HSCC Joint Security Plan Template</option><option>CIS Controls Self-Assessment</option><option>Shared Assessments SIG</option><option>Organization Custom Questionnaire</option><option>Vendor-Provided SoC 2 Type II</option></select></div>
+          <div class="field-group"><label class="required">Response Status</label><select id="qStatus"><option value="">Select...</option><option>Received – Complete</option><option>Received – Partial / Gaps Present</option><option>Pending – Awaiting Vendor</option><option>Overdue (&gt;30 days)</option><option>Vendor Declined to Respond</option><option>Not Applicable</option></select></div>
+        </div>
+        <div class="field-group"><label>Vendor Security / PSIRT Contact</label><input type="text" id="psirtContact" placeholder="Name / Email / Ticket portal URL"></div>
+        <div class="field-group"><label>Gaps / Concerns Identified</label><textarea id="qNotes" placeholder="Document missing sections, unacceptable responses, or discrepancies requiring follow-up..."></textarea></div>
+      </div>
+      <div class="card"><div class="card-title">Security Domain Assessment</div><div id="secDomains"></div></div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">SBOM &amp; Vulnerability Disclosure</div>
+        <div class="field-group"><label>Software Bill of Materials (SBOM)</label><select id="sbomStatus"><option value="">Select...</option><option>Provided – SPDX Format</option><option>Provided – CycloneDX Format</option><option>Provided – Proprietary Format</option><option>Not Provided – Requested</option><option>Vendor Unable to Provide</option></select></div>
+        <div class="field-group"><label>Known CVEs Disclosed by Vendor</label><textarea id="vendorCVEs" placeholder="CVE-YYYY-NNNNN, CVSS score, description, patch status..."></textarea></div>
+        <div class="field-group"><label>Vulnerability Disclosure Program (VDP)</label><select id="vdpStatus"><option value="">Select...</option><option>Active VDP with published security.txt</option><option>Informal process – no published policy</option><option>No VDP in place</option><option>Unknown</option></select></div>
+        <div class="field-group"><label>Vendor Security Certification / Attestation</label><select id="vendorCert"><option value="">Select...</option><option>SOC 2 Type II (current)</option><option>ISO 27001 Certified</option><option>HITRUST CSF Certified</option><option>None</option><option>Other (document below)</option></select></div>
+      </div>
+      <div class="card"><div class="card-title">Risk Flag Checklist</div><ul class="checklist" id="cl-flags"></ul></div>
+    </div>
+  </div>
+
+  <!-- PHASE 3 -->
+  <div class="phase-panel" id="phase-3">
+    <div class="phase-header">
+      <div class="phase-title-group"><div class="phase-icon-box pib3">⚠️</div><div><h2>Phase 3 — Risk Assessment</h2><p>NIST SP 800-30 threat/vulnerability analysis, HIPAA risk analysis requirements, likelihood × impact scoring</p></div></div>
+      <div class="phase-actions"><button class="btn btn-secondary btn-sm" onclick="clearPhase(3)">Reset</button><button class="btn btn-primary btn-sm" onclick="markPhaseComplete(3)">✓ Complete</button></div>
+    </div>
+    <div class="grid-2" style="margin-bottom:16px;">
+      <div class="card">
+        <div class="card-title">System Categorization</div>
+        <div class="grid-2">
+          <div class="field-group"><label>HIPAA Risk Analysis Trigger</label><select id="hipaaRaTrigger"><option value="">Select...</option><option>New device acquisition</option><option>New network connection / integration</option><option>Major software / OS update</option><option>Security incident / breach</option><option>Environmental change</option><option>Periodic (Annual / Biennial)</option></select></div>
+          <div class="field-group"><label>NIST CSF Profile</label><select id="csfProfile"><option value="">Select...</option><option>CSF 2.0 – Tier 1 (Partial)</option><option>CSF 2.0 – Tier 2 (Risk Informed)</option><option>CSF 2.0 – Tier 3 (Repeatable)</option><option>CSF 2.0 – Tier 4 (Adaptive)</option></select></div>
+          <div class="field-group"><label>Confidentiality Impact</label><select id="confImpact" onchange="computeRisk()"><option value="">--</option><option>Low</option><option>Moderate</option><option>High</option></select></div>
+          <div class="field-group"><label>Integrity Impact</label><select id="integImpact" onchange="computeRisk()"><option value="">--</option><option>Low</option><option>Moderate</option><option>High</option></select></div>
+          <div class="field-group"><label>Availability Impact</label><select id="availImpact" onchange="computeRisk()"><option value="">--</option><option>Low</option><option>Moderate</option><option>High</option></select></div>
+          <div class="field-group"><label>Overall Impact Level</label><select id="impactLevel"><option value="">Select...</option><option>LOW</option><option>MODERATE</option><option>HIGH</option></select></div>
+        </div>
+        <div class="field-group"><label>Applicable Regulatory Frameworks</label><div class="framework-tags" id="frameworkTags"></div></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Risk Score Matrix — Click to Select (Likelihood × Impact)</div>
+        <div style="display:flex;gap:10px;align-items:flex-start;">
+          <div style="display:flex;flex-direction:column;gap:3px;padding-top:3px;">
+            <div style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-muted);height:38px;display:flex;align-items:center;">CRIT</div>
+            <div style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-muted);height:38px;display:flex;align-items:center;">HIGH</div>
+            <div style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-muted);height:38px;display:flex;align-items:center;">MED</div>
+            <div style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-muted);height:38px;display:flex;align-items:center;">LOW</div>
+            <div style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-muted);height:38px;display:flex;align-items:center;">V.LOW</div>
+          </div>
+          <div style="flex:1;">
+            <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:2px;margin-bottom:4px;">
+              <div style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-muted);text-align:center;">V.LOW</div>
+              <div style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-muted);text-align:center;">LOW</div>
+              <div style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-muted);text-align:center;">MED</div>
+              <div style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-muted);text-align:center;">HIGH</div>
+              <div style="font-family:'DM Mono',monospace;font-size:8px;color:var(--text-muted);text-align:center;">V.HIGH</div>
+            </div>
+            <div class="risk-matrix" id="riskMatrix"></div>
+          </div>
+        </div>
+        <div style="margin-top:12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <span style="font-family:'DM Mono',monospace;font-size:9px;color:var(--text-muted);">SELECTED RISK:</span>
+          <span class="badge badge-amber" id="selectedRisk">NOT SET</span>
+          <span style="font-family:'DM Mono',monospace;font-size:9px;color:var(--text-muted);">· dashed = auto-computed from CIA</span>
+        </div>
+        <hr class="sec-div">
+        <div class="field-group"><label>Residual Risk Acceptance Justification</label><textarea id="residualJustification" placeholder="Document accepted residual risks with clinical and operational rationale..."></textarea></div>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">Threat &amp; Vulnerability Identification</div>
+        <div class="field-group"><label>Applicable Threat Vectors</label><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;" id="threatVectors"></div></div>
+        <hr class="sec-div">
+        <div class="field-group"><label>Known CVEs / NVD Findings</label><textarea id="cveList" placeholder="CVE-YYYY-NNNNN | CVSS: x.x | Description | Patch Status..."></textarea></div>
+        <div class="field-group"><label>Vulnerability Discovery Source</label><select id="vulnSource"><option value="">Select...</option><option>NVD / NIST Scan</option><option>CISA KEV Alert</option><option>H-ISAC Threat Intelligence</option><option>Vendor Security Advisory</option><option>Internal Vulnerability Scan (Nessus / Qualys)</option><option>Penetration Test / Purple Team</option><option>Third-Party Security Assessment</option></select></div>
+        <div class="field-group"><label>Threat Intelligence Sources Referenced</label><select id="tiSource"><option value="">Select...</option><option>H-ISAC TLP Feeds</option><option>CISA Advisories (ICS / Medical)</option><option>FDA MedWatch / Cybersecurity Advisories</option><option>MS-ISAC</option><option>Commercial TI Platform</option></select></div>
+      </div>
+      <div class="card"><div class="card-title">Compensating Controls</div><ul class="checklist" id="cl-controls"></ul></div>
+    </div>
+  </div>
+
+  <!-- PHASE 4 -->
+  <div class="phase-panel" id="phase-4">
+    <div class="phase-header">
+      <div class="phase-title-group"><div class="phase-icon-box pib4">🔐</div><div><h2>Phase 4 — Authorization &amp; Governance</h2><p>Operational authorization decision, approval chain, GRC documentation, and BAA / contractual alignment</p></div></div>
+      <div class="phase-actions"><button class="btn btn-secondary btn-sm" onclick="clearPhase(4)">Reset</button><button class="btn btn-primary btn-sm" onclick="markPhaseComplete(4)">✓ Complete</button></div>
+    </div>
+    <div class="grid-2" style="margin-bottom:16px;">
+      <div class="card">
+        <div class="card-title">Authorization Decision</div>
+        <div class="grid-2">
+          <div class="field-group"><label class="required">Authorization Type</label><select id="authType"><option value="">Select...</option><option>Full Authorization (≥12 months)</option><option>Conditional Authorization – 90 days</option><option>Conditional Authorization – 6 months</option><option>Denial – Device Not Authorized</option><option>Decommission / Replacement Required</option></select></div>
+          <div class="field-group"><label>GRC Platform Ticket #</label><input type="text" id="grcTicket" placeholder="e.g., ServiceNow / Archer / RSA #"></div>
+          <div class="field-group"><label>Package Submitted Date</label><input type="date" id="authSubmitted"></div>
+          <div class="field-group"><label>Authorization Decision Date</label><input type="date" id="authDecision"></div>
+          <div class="field-group"><label>Authorization Expiration</label><input type="date" id="authExpiry"></div>
+          <div class="field-group"><label class="required">Current Status</label><select id="authStatus"><option value="">Select...</option><option>Pending – Under Review</option><option>Authorized – Active</option><option>Conditionally Authorized</option><option>Denied – Not Authorized</option><option>Expired – Renewal Required</option><option>Decommissioned</option></select></div>
+        </div>
+        <div class="field-group"><label>Conditions / Restrictions / Notes</label><textarea id="authConditions" placeholder="Document conditional authorization terms, operational restrictions, or required milestones..."></textarea></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Approval Chain</div>
+        <div class="field-group"><label>Information Security Officer (ISO)</label><input type="text" id="isoApprover" placeholder="Name / Date Signed"></div>
+        <div class="field-group"><label>CISO / VP of Information Security</label><input type="text" id="ciso" placeholder="Name / Date Signed"></div>
+        <div class="field-group"><label>Authorizing Official / CIO</label><input type="text" id="cio" placeholder="Name / Date Signed"></div>
+        <div class="field-group"><label>Clinical Engineering Director</label><input type="text" id="clinEngDir" placeholder="Name / Date Signed"></div>
+        <div class="field-group"><label>Clinical / Department Chief Endorser</label><input type="text" id="deptChief" placeholder="Name / Title"></div>
+        <div class="field-group"><label>Legal / Compliance Review</label><input type="text" id="legalReview" placeholder="Attorney / Compliance Officer / Date"></div>
+        <div class="field-group"><label>Privacy Officer Sign-off</label><input type="text" id="privacyOfficer" placeholder="Name / Date Signed"></div>
+      </div>
+    </div>
+    <div class="card"><div class="card-title">Authorization Package Checklist</div><div class="grid-3"><ul class="checklist" id="cl-auth-a"></ul><ul class="checklist" id="cl-auth-b"></ul><ul class="checklist" id="cl-auth-c"></ul></div></div>
+  </div>
+
+  <!-- PHASE 5 -->
+  <div class="phase-panel" id="phase-5">
+    <div class="phase-header">
+      <div class="phase-title-group"><div class="phase-icon-box pib5">📌</div><div><h2>Phase 5 — Remediation Tracking</h2><p>Finding lifecycle management, ownership assignment, due date tracking, and closure evidence</p></div></div>
+      <div class="phase-actions"><button class="btn btn-secondary btn-sm" onclick="addFinding()">+ Add Finding</button><button class="btn btn-primary btn-sm" onclick="markPhaseComplete(5)">✓ Complete</button></div>
+    </div>
+    <div class="status-row">
+      <div class="status-card"><div class="sc-val" id="findTotal">0</div><div class="sc-label">Total Findings</div></div>
+      <div class="status-card"><div class="sc-val" style="color:var(--red);" id="findOpen">0</div><div class="sc-label">Open</div></div>
+      <div class="status-card"><div class="sc-val" style="color:var(--amber);" id="findInProgress">0</div><div class="sc-label">In Progress</div></div>
+      <div class="status-card"><div class="sc-val" style="color:var(--green);" id="findClosed">0</div><div class="sc-label">Closed</div></div>
+      <div class="status-card"><div class="sc-val" style="color:#b50000;" id="findOverdue">0</div><div class="sc-label">Overdue</div></div>
+    </div>
+    <div class="card">
+      <div class="card-title">Remediation Items</div>
+      <div class="poam-header-row"><span class="poam-hcell">ID</span><span class="poam-hcell">Finding / Weakness</span><span class="poam-hcell">Owner</span><span class="poam-hcell">Due Date</span><span class="poam-hcell">Severity</span><span class="poam-hcell">Status</span><span class="poam-hcell"></span></div>
+      <div id="findingRows"></div>
+      <button class="btn btn-secondary btn-sm" style="margin-top:10px;" onclick="addFinding()">+ Add Remediation Item</button>
+    </div>
+  </div>
+
+  <!-- PHASE 6 -->
+  <div class="phase-panel" id="phase-6">
+    <div class="phase-header">
+      <div class="phase-title-group"><div class="phase-icon-box pib6">📡</div><div><h2>Phase 6 — Continuous Monitoring</h2><p>Ongoing surveillance, SIEM / MDM integration, reassessment scheduling, and incident logging</p></div></div>
+      <div class="phase-actions"><button class="btn btn-secondary btn-sm" onclick="clearPhase(6)">Reset</button><button class="btn btn-primary btn-sm" onclick="markPhaseComplete(6)">✓ Complete</button></div>
+    </div>
+    <div class="grid-3" style="margin-bottom:16px;">
+      <div class="card">
+        <div class="card-title">Monitoring Configuration</div>
+        <div class="field-group"><label>SIEM Platform</label><select id="siemPlatform"><option value="">Select...</option><option>Splunk Enterprise Security</option><option>Microsoft Sentinel</option><option>IBM QRadar</option><option>Securonix</option><option>Elastic SIEM</option><option>Other / Custom</option><option>No SIEM</option></select></div>
+        <div class="field-group"><label>Log Forwarding Status</label><select id="logStatus"><option value="">Select...</option><option>Active – Logs forwarding to SIEM</option><option>Partial – Some logs forwarding</option><option>Not Configured</option><option>Device does not support syslog</option></select></div>
+        <div class="field-group"><label>Network Monitoring Tool</label><select id="ndTool"><option value="">Select...</option><option>Claroty</option><option>Medigate / Claroty Healthcare</option><option>Ordr</option><option>Armis</option><option>Nuvolo / ServiceNow</option><option>Tenable.ot</option><option>Other / Internal</option><option>None</option></select></div>
+        <div class="field-group"><label>Vulnerability Scan Profile</label><input type="text" id="scanProfile" placeholder="e.g., Nessus / Qualys BioMed Profile"></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Review Schedule</div>
+        <div class="field-group"><label>Reassessment Date</label><input type="date" id="reassessDate"></div>
+        <div class="field-group"><label>Review Frequency</label><select id="reviewFreq"><option value="">Select...</option><option>Annual (Authorization renewal)</option><option>Semi-Annual</option><option>Quarterly (Conditional Authorization)</option><option>Monthly (High Risk Device)</option><option>Continuous (Critical / Life-Sustaining)</option></select></div>
+        <div class="field-group"><label>Last Vulnerability Scan Date</label><input type="date" id="lastScanDate"></div>
+        <div class="field-group"><label>Last Scan Finding Count</label><input type="number" id="lastScanCount" placeholder="e.g., 3"></div>
+        <div class="field-group"><label>Next Scheduled Patch Window</label><input type="date" id="patchWindow"></div>
+        <div class="field-group"><label>HIPAA Breach Notification Clock</label><select id="breachProtocol"><option value="">Select...</option><option>Protocol established (&lt;60 day requirement)</option><option>Protocol under development</option><option>Not yet established</option></select></div>
+      </div>
+      <div class="card"><div class="card-title">Control Status Dashboard</div><div class="monitor-grid" id="monitorGrid"></div></div>
+    </div>
+    <div class="grid-2">
+      <div class="card"><div class="card-title">Monitoring Checklist</div><ul class="checklist" id="cl-monitor"></ul></div>
+      <div class="card">
+        <div class="card-title">Incident &amp; Event Log</div>
+        <div class="timeline" id="incidentTimeline"><div class="tl-item tl-active"><div class="tl-date">Assessment initiated</div><div class="tl-event">Monitoring period begins — no incidents recorded</div></div></div>
+        <div style="margin-top:14px;display:flex;gap:8px;"><input type="text" id="newIncident" placeholder="Log security event, finding, or status change..."><button class="btn btn-secondary btn-sm" onclick="addIncident()">Log</button></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>HEALTHCARE MDRA · HIPAA 45 CFR §164.308(a)(1) · NIST SP 800-30 · NIST CSF 2.0 · FDA POST-MARKET CYBERSECURITY GUIDANCE · FOR INTERNAL USE ONLY</p>
+  <div class="nav-btns"><button class="btn btn-secondary btn-sm" onclick="prevPhase()">◀ Previous</button><button class="btn btn-primary btn-sm" onclick="nextPhase()">Next ▶</button></div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  let currentPhase = 1;
+  const totalPhases = 6;
+  const phaseComplete = {1:false,2:false,3:false,4:false,5:false,6:false};
+  let findingCount = 0;
+
+  // ── CHECKLIST DEFINITIONS ──────────────────────────────────────────
+  const checklists = {
+    'cl-intake':['Device registered in CMDB / asset management','Clinical Engineering / Biomed engaged','Information Security Officer assigned','Connectivity type classified','PHI/PII exposure level determined','Network topology / segmentation reviewed','Vendor security contact identified','BAA requirement assessed','Security questionnaire request sent to vendor'],
+    'cl-flags':['Default credentials cannot be changed by customer','Patch / update process not documented or controlled','Vendor remote access requires no MFA','Device runs deprecated / EOL operating system','Antivirus / EDR not supported by vendor','Data transmitted in cleartext / unencrypted','Audit logging absent, incomplete, or not exportable','No BAA executed and vendor handles PHI','PSIRT / security contact unresponsive or unknown'],
+    'cl-controls':['Network segmentation / VLAN isolation applied','Firewall ACLs restrict inbound / outbound traffic','IDS/IPS monitoring deployed on device subnet','Physical access controls (badge, lock) in place','USB / removable media ports disabled or controlled','Audit logs forwarded to central SIEM','Patch management plan / exception documented','Incident response plan references device','Vendor remote access session logging enabled'],
+    'cl-auth-a':['System / Device Security Plan documented','HIPAA Risk Analysis completed (§164.308(a)(1))','Risk Assessment Report finalized'],
+    'cl-auth-b':['Privacy Impact Assessment (PIA) completed','BAA fully executed with vendor','Remediation / POA&M submitted with findings'],
+    'cl-auth-c':['Configuration baseline documented','Interconnection agreements documented','Authorizing official signature obtained'],
+    'cl-monitor':['Device enrolled in IoMT / asset discovery platform','Log forwarding to SIEM verified and tested','Automated vulnerability scan scheduled','Alert thresholds / SIEM rules configured','Remediation items reviewed at last cycle','CISA / H-ISAC alerts subscribed for device vendor','Annual reassessment date calendared','FDA cybersecurity post-market guidance reviewed','Clinical and Biomed stakeholders notified of findings']
+  };
+
+  function buildChecklists() {
+    Object.entries(checklists).forEach(([listId, items]) => {
+      const ul = document.getElementById(listId);
+      ul.innerHTML = '';
+      items.forEach((txt, i) => {
+        const id = `${listId}-${i}`;
+        const li = document.createElement('li');
+        li.id = id + '-li';
+        li.innerHTML = `<input type="checkbox" id="${id}" onchange="checklistUpdate(this)"> <span>${txt}</span>`;
+        ul.appendChild(li);
+      });
+    });
+  }
+
+  function checklistUpdate(cb) {
+    const li = cb.closest('li');
+    cb.checked ? li.classList.add('checked') : li.classList.remove('checked');
+  }
+
+  // ── SECURITY DOMAINS ────────────────────────────────────────────────
+  const secDomains = [
+    { name:'A – Access & Identity Management', items:['Default credentials changeable by customer','Role-based access control (RBAC)','Session timeout / auto-lock','Audit trail of user access'] },
+    { name:'B – Patching & Configuration', items:['Patch process documented','Vendor patch cadence defined','Emergency patch SLA stated','Config baseline provided'] },
+    { name:'C – Data Protection', items:['PHI encrypted at rest','PHI encrypted in transit (TLS 1.2+)','Removable media controls','Backup & recovery documented'] },
+    { name:'D – Network & Communication', items:['Network protocols documented','No legacy protocols (telnet/FTP)','Firewall / host FW supported','Remote access MFA required'] },
+    { name:'E – Cybersecurity Tooling', items:['AV / EDR supported','SIEM / syslog export supported','IDS compatible','FIPS 140-2 crypto modules'] },
+    { name:'F – Audit & Incident Response', items:['Tamper-evident log mechanism','Log retention configurable','Vendor IRP documented','24/7 PSIRT contact available'] },
+  ];
+
+  function buildSecDomains() {
+    const c = document.getElementById('secDomains'); c.innerHTML = '';
+    secDomains.forEach((d, di) => {
+      const w = document.createElement('div'); w.className = 'sec-domain';
+      w.innerHTML = `<div class="sec-domain-name">${d.name}</div>`;
+      d.items.forEach((item, ii) => {
+        const row = document.createElement('div'); row.className = 'sec-row';
+        row.dataset.key = `${di}-${ii}`;
+        row.innerHTML = `<span>${item}</span><div class="sec-toggle">
+          <button class="sec-btn yes" onclick="secToggle(this,'yes')">Y</button>
+          <button class="sec-btn no" onclick="secToggle(this,'no')">N</button>
+          <button class="sec-btn na" onclick="secToggle(this,'na')">N/A</button></div>`;
+        w.appendChild(row);
+      });
+      c.appendChild(w);
+    });
+  }
+  function secToggle(btn, type) {
+    btn.parentElement.querySelectorAll('.sec-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+
+  // ── FRAMEWORK TAGS ──────────────────────────────────────────────────
+  const frameworks = ['HIPAA Security Rule','HITECH Act','NIST CSF 2.0','NIST 800-30','NIST 800-66r2','ISO 27001','HITRUST CSF','Joint Commission','CIS Controls v8','FDA Cybersecurity Guidance','SOC 2 Type II','21 CFR Part 11'];
+  function buildFrameworkTags() {
+    const c = document.getElementById('frameworkTags'); c.innerHTML = '';
+    frameworks.forEach(f => {
+      const t = document.createElement('span'); t.className = 'ftag'; t.textContent = f; t.dataset.fw = f;
+      t.onclick = () => t.classList.toggle('active-tag'); c.appendChild(t);
+    });
+  }
+
+  // ── RISK MATRIX ─────────────────────────────────────────────────────
+  const riskDefs = [
+    ['risk-lm','risk-med','risk-high','risk-crit','risk-crit'],
+    ['risk-low','risk-lm','risk-med','risk-high','risk-crit'],
+    ['risk-vl','risk-low','risk-lm','risk-med','risk-high'],
+    ['risk-vl','risk-vl','risk-low','risk-lm','risk-med'],
+    ['risk-vl','risk-vl','risk-vl','risk-low','risk-lm'],
+  ];
+  const riskLabel = {'risk-vl':'V.LOW','risk-low':'LOW','risk-lm':'L-MOD','risk-med':'MODERATE','risk-high':'HIGH','risk-crit':'CRITICAL'};
+  const badgeMap = {'risk-vl':'badge-teal','risk-low':'badge-green','risk-lm':'badge-blue','risk-med':'badge-amber','risk-high':'badge-red','risk-crit':'badge-red'};
+
+  function buildRiskMatrix() {
+    const m = document.getElementById('riskMatrix'); m.innerHTML = '';
+    riskDefs.forEach((row, ri) => row.forEach((cls, ci) => {
+      const cell = document.createElement('div');
+      cell.className = `matrix-cell ${cls}`; cell.textContent = riskLabel[cls];
+      cell.dataset.row = ri; cell.dataset.col = ci;
+      cell.onclick = () => {
+        document.querySelectorAll('.matrix-cell').forEach(c => c.classList.remove('selected'));
+        cell.classList.add('selected');
+        const el = document.getElementById('selectedRisk');
+        el.textContent = riskLabel[cls]; el.className = 'badge ' + badgeMap[cls];
+      };
+      m.appendChild(cell);
+    }));
+  }
+
+  // Auto-compute risk from CIA triad (highest impact → impact axis; flags → likelihood)
+  function computeRisk() {
+    const flags = document.querySelectorAll('#cl-flags input:checked').length;
+    const result = JSON.parse(mdra.compute_risk_json(
+      document.getElementById('confImpact').value,
+      document.getElementById('integImpact').value,
+      document.getElementById('availImpact').value,
+      flags
+    ));
+    const el = document.getElementById('computedRisk');
+    el.textContent = result.label;
+    el.className = result.className;
+    document.querySelectorAll('.matrix-cell').forEach(m => m.classList.remove('computed'));
+    if (result.row === null || result.row === undefined) return;
+    const cell = document.querySelector(`.matrix-cell[data-row="${result.row}"][data-col="${result.col}"]`);
+    if (cell) cell.classList.add('computed');
+  }
+
+  // ── THREAT VECTORS ──────────────────────────────────────────────────
+  const threats = ['Unauthorized Network Access','Default / Shared Credentials','Unpatched OS / Software','Ransomware / Malware','Supply Chain Compromise','Removable Media / USB','Remote Service Exploitation','Insider Threat','Denial of Service (DoS)','PHI Exfiltration via HL7','DICOM Injection / Abuse','Physical Tampering','Phishing / Social Engineering','Lateral Movement'];
+  function buildThreatVectors() {
+    const c = document.getElementById('threatVectors'); c.innerHTML = '';
+    threats.forEach(t => {
+      const b = document.createElement('button'); b.className = 'tvec'; b.textContent = t; b.dataset.threat = t;
+      b.onclick = () => b.classList.toggle('t-active'); c.appendChild(b);
+    });
+  }
+
+  // ── MONITOR GRID ────────────────────────────────────────────────────
+  const monitorItems = [
+    {label:'Patch Mgmt', state:'amber', text:'Pending'},
+    {label:'Audit Logs', state:'green', text:'Active'},
+    {label:'Net Segment', state:'green', text:'Confirmed'},
+    {label:'EDR / AV', state:'red', text:'Not Supported'},
+    {label:'MFA', state:'gray', text:'N/A'},
+    {label:'Encryption', state:'green', text:'Active'},
+    {label:'BAA', state:'green', text:'Executed'},
+    {label:'SIEM Feed', state:'amber', text:'Partial'},
+    {label:'IoMT Monitor', state:'gray', text:'Pending'},
+  ];
+  function buildMonitorGrid() {
+    const c = document.getElementById('monitorGrid'); c.innerHTML = '';
+    monitorItems.forEach(m => {
+      const d = document.createElement('div'); d.className = 'monitor-item';
+      d.innerHTML = `<div class="mi-label">${m.label}</div><div class="mi-status"><div class="dot dot-${m.state}"></div>${m.text}</div>`;
+      c.appendChild(d);
+    });
+  }
+
+  // ── NAVIGATION ──────────────────────────────────────────────────────
+  function switchPhase(n) {
+    document.querySelectorAll('.phase-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.phase-tab').forEach(t => t.classList.remove('active'));
+    document.getElementById('phase-' + n).classList.add('active');
+    document.querySelector(`.phase-tab[data-phase="${n}"]`).classList.add('active');
+    currentPhase = n; window.scrollTo({top:0, behavior:'smooth'});
+  }
+  function nextPhase() { if (currentPhase < totalPhases) switchPhase(currentPhase + 1); }
+  function prevPhase() { if (currentPhase > 1) switchPhase(currentPhase - 1); }
+  function markPhaseComplete(n) { phaseComplete[n] = true; document.getElementById('dot-'+n).className = 'ph-dot complete'; updateProgress(); }
+  function clearPhase(n) { phaseComplete[n] = false; document.getElementById('dot-'+n).className = n === currentPhase ? 'ph-dot active-dot' : 'ph-dot'; updateProgress(); }
+
+  // ── PROGRESS ────────────────────────────────────────────────────────
+  function updateProgress() {
+    const req = ['deviceName','manufacturer','facility','connectivity','dataSensitivity','qRequestDate','qStatus','authType','authStatus'];
+    const values = req.map(id => { const el = document.getElementById(id); return el ? el.value : ''; });
+    const completed = Object.values(phaseComplete).filter(Boolean).length;
+    const result = JSON.parse(mdra.progress_json(JSON.stringify(values), completed));
+    const pct = result.pct;
+    document.getElementById('progressFill').style.width = pct + '%';
+    document.getElementById('progressPct').textContent = pct + '%';
+    const s = document.getElementById('overallStatus');
+    s.textContent = result.status;
+    s.className = result.className;
+    for (let i=1;i<=totalPhases;i++){ const el=document.getElementById('pdp-'+i); if(el) el.className='pdp-dot'+(phaseComplete[i]?' done':''); }
+  }
+  function buildPhaseDots() {
+    const c = document.getElementById('phaseDots'); c.innerHTML='';
+    for (let i=1;i<=totalPhases;i++){ const d=document.createElement('div'); d.className='pdp-item'; d.innerHTML=`<div class="pdp-dot" id="pdp-${i}"></div>`; c.appendChild(d); }
+  }
+  function updateOrgDisplay() {
+    const org = document.getElementById('orgName').value.trim();
+    document.getElementById('orgDisplay').textContent = org || 'Not Set';
+  }
+
+  // ── FINDINGS ────────────────────────────────────────────────────────
+  function addFinding(data) {
+    findingCount++;
+    const container = document.getElementById('findingRows');
+    const today = new Date().toISOString().split('T')[0];
+    const d = data || {};
+    const row = document.createElement('div');
+    row.className = 'poam-row'; row.id = `find-${findingCount}`;
+    row.innerHTML = `
+      <span class="poam-id">${d.id || 'F-'+String(findingCount).padStart(3,'0')}</span>
+      <input type="text" class="f-desc" placeholder="Describe finding..." style="font-size:12px;" oninput="updateFindingSummary()">
+      <input type="text" class="f-owner" placeholder="Owner / Team">
+      <input type="date" class="f-due" value="${d.due || today}" oninput="updateFindingSummary()">
+      <select class="f-sev" oninput="updateFindingSummary()"><option value="critical">Critical</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select>
+      <select class="f-status" oninput="updateFindingSummary()"><option value="open">Open</option><option value="inprogress">In Progress</option><option value="closed">Closed</option><option value="accepted">Risk Accepted</option></select>
+      <button class="row-del" onclick="this.closest('.poam-row').remove();updateFindingSummary()" title="Delete">✕</button>`;
+    container.appendChild(row);
+    if (d.desc) row.querySelector('.f-desc').value = d.desc;
+    if (d.owner) row.querySelector('.f-owner').value = d.owner;
+    if (d.sev) row.querySelector('.f-sev').value = d.sev;
+    if (d.status) row.querySelector('.f-status').value = d.status;
+    updateFindingSummary();
+  }
+  function updateFindingSummary() {
+    const rows = document.querySelectorAll('#findingRows .poam-row');
+    const findings = [...rows].map(r => ({
+      due: r.querySelector('.f-due').value,
+      status: r.querySelector('.f-status').value
+    }));
+    const today = new Date(); today.setHours(0,0,0,0);
+    const result = JSON.parse(mdra.finding_summary_json(JSON.stringify(findings), today.getTime()));
+    document.getElementById('findTotal').textContent = result.total;
+    document.getElementById('findOpen').textContent = result.open;
+    document.getElementById('findInProgress').textContent = result.inprogress;
+    document.getElementById('findClosed').textContent = result.closed;
+    document.getElementById('findOverdue').textContent = result.overdue;
+  }
+
+  // ── INCIDENTS ───────────────────────────────────────────────────────
+  function addIncident(text, dateStr) {
+    const t = text || document.getElementById('newIncident').value.trim();
+    if (!t) return;
+    const tl = document.getElementById('incidentTimeline');
+    const item = document.createElement('div'); item.className = 'tl-item tl-done';
+    const ds = dateStr || new Date().toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+    item.innerHTML = `<div class="tl-date">${ds}</div><div class="tl-event">${t}</div>`;
+    tl.insertBefore(item, tl.firstChild);
+    if (!text) document.getElementById('newIncident').value = '';
+  }
+
+  // ── STATE SERIALIZATION ─────────────────────────────────────────────
+  const fieldIds = ['deviceName','manufacturer','assetTag','fdaNum','swVersion','fwVersion','osVersion','eosDate','orgName','entityType','facility','dept','clinEngPoc','isoPoc','clinOwner','initDate','connectivity','ehrIntegration','vlan','ipAddr','remoteAccess','dataSensitivity','encRest','encTransit','authMethod','baaStatus','qRequestDate','qReceivedDate','qFormat','qStatus','psirtContact','qNotes','sbomStatus','vendorCVEs','vdpStatus','vendorCert','hipaaRaTrigger','csfProfile','confImpact','integImpact','availImpact','impactLevel','residualJustification','cveList','vulnSource','tiSource','authType','grcTicket','authSubmitted','authDecision','authExpiry','authStatus','authConditions','isoApprover','ciso','cio','clinEngDir','deptChief','legalReview','privacyOfficer','siemPlatform','logStatus','ndTool','scanProfile','reassessDate','reviewFreq','lastScanDate','lastScanCount','patchWindow','breachProtocol'];
+
+  function gatherState() {
+    const st = { assessmentId: document.getElementById('assessmentId').textContent, fields:{}, checks:{}, secDomains:{}, frameworks:[], threats:[], selectedRisk:null, findings:[], incidents:[], phaseComplete:{...phaseComplete} };
+    fieldIds.forEach(id => { const el = document.getElementById(id); if (el) st.fields[id] = el.value; });
+    document.querySelectorAll('.checklist input[type="checkbox"]').forEach(cb => st.checks[cb.id] = cb.checked);
+    document.querySelectorAll('#secDomains .sec-row').forEach(r => {
+      const active = r.querySelector('.sec-btn.active');
+      if (active) st.secDomains[r.dataset.key] = active.classList.contains('yes')?'yes':active.classList.contains('no')?'no':'na';
+    });
+    document.querySelectorAll('#frameworkTags .ftag.active-tag').forEach(t => st.frameworks.push(t.dataset.fw));
+    document.querySelectorAll('#threatVectors .tvec.t-active').forEach(t => st.threats.push(t.dataset.threat));
+    const sel = document.querySelector('.matrix-cell.selected');
+    if (sel) st.selectedRisk = {row:sel.dataset.row, col:sel.dataset.col};
+    document.querySelectorAll('#findingRows .poam-row').forEach(r => st.findings.push({
+      id:r.querySelector('.poam-id').textContent, desc:r.querySelector('.f-desc').value, owner:r.querySelector('.f-owner').value,
+      due:r.querySelector('.f-due').value, sev:r.querySelector('.f-sev').value, status:r.querySelector('.f-status').value }));
+    document.querySelectorAll('#incidentTimeline .tl-item').forEach(it => {
+      if (!it.classList.contains('tl-active')) st.incidents.push({date:it.querySelector('.tl-date').textContent, event:it.querySelector('.tl-event').textContent});
+    });
+    return st;
+  }
+
+  function applyState(st) {
+    resetAll(true);
+    if (st.assessmentId) document.getElementById('assessmentId').textContent = st.assessmentId;
+    Object.entries(st.fields||{}).forEach(([id,v]) => { const el=document.getElementById(id); if(el) el.value=v; });
+    Object.entries(st.checks||{}).forEach(([id,v]) => { const cb=document.getElementById(id); if(cb){ cb.checked=v; checklistUpdate(cb); } });
+    Object.entries(st.secDomains||{}).forEach(([key,val]) => {
+      const row = document.querySelector(`#secDomains .sec-row[data-key="${key}"]`);
+      if (row){ const b=row.querySelector('.sec-btn.'+val); if(b) secToggle(b,val); }
+    });
+    (st.frameworks||[]).forEach(fw => { const t=document.querySelector(`#frameworkTags .ftag[data-fw="${fw}"]`); if(t) t.classList.add('active-tag'); });
+    (st.threats||[]).forEach(th => { const t=document.querySelector(`#threatVectors .tvec[data-threat="${th}"]`); if(t) t.classList.add('t-active'); });
+    if (st.selectedRisk){ const c=document.querySelector(`.matrix-cell[data-row="${st.selectedRisk.row}"][data-col="${st.selectedRisk.col}"]`); if(c) c.click(); }
+    (st.findings||[]).forEach(f => addFinding(f));
+    (st.incidents||[]).forEach(i => addIncident(i.event, i.date));
+    Object.entries(st.phaseComplete||{}).forEach(([n,v]) => { phaseComplete[n]=v; document.getElementById('dot-'+n).className = v?'ph-dot complete':(n=='1'?'ph-dot active-dot':'ph-dot'); });
+    updateOrgDisplay(); computeRisk(); updateFindingSummary(); updateProgress();
+  }
+
+  // ── SAVE / LOAD / EXPORT ────────────────────────────────────────────
+  function saveJSON() {
+    const data = JSON.stringify(gatherState(), null, 2);
+    const blob = new Blob([data], {type:'application/json'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = (document.getElementById('assessmentId').textContent || 'mdra') + '.json';
+    a.click(); toast('Assessment saved as JSON');
+  }
+  function loadJSON(evt) {
+    const file = evt.target.files[0]; if (!file) return;
+    const reader = new FileReader();
+    reader.onload = e => { try { applyState(JSON.parse(e.target.result)); toast('Assessment loaded'); } catch(err){ toast('Invalid file'); } };
+    reader.readAsText(file); evt.target.value='';
+  }
+  function exportReport() {
+    const st = gatherState();
+    const html = mdra.render_report_html(JSON.stringify(st), new Date().toLocaleString());
+    const w = window.open('', '_blank');
+    w.document.write(html); w.document.close();
+    toast('Report generated — use browser Print to save as PDF');
+  }
+
+  function resetAll(silent) {
+    fieldIds.forEach(id => { const el=document.getElementById(id); if(el) el.value=''; });
+    document.querySelectorAll('.checklist input[type="checkbox"]').forEach(cb => { cb.checked=false; checklistUpdate(cb); });
+    document.querySelectorAll('#secDomains .sec-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('#frameworkTags .ftag').forEach(t => t.classList.remove('active-tag'));
+    document.querySelectorAll('#threatVectors .tvec').forEach(t => t.classList.remove('t-active'));
+    document.querySelectorAll('.matrix-cell').forEach(c => c.classList.remove('selected','computed'));
+    document.getElementById('selectedRisk').textContent='NOT SET'; document.getElementById('selectedRisk').className='badge badge-amber';
+    document.getElementById('findingRows').innerHTML=''; findingCount=0;
+    document.getElementById('incidentTimeline').innerHTML='<div class="tl-item tl-active"><div class="tl-date">Assessment initiated</div><div class="tl-event">Monitoring period begins — no incidents recorded</div></div>';
+    for(let i=1;i<=totalPhases;i++){ phaseComplete[i]=false; document.getElementById('dot-'+i).className=i===1?'ph-dot active-dot':'ph-dot'; }
+    if (!silent){ generateId(); document.getElementById('initDate').value=new Date().toISOString().split('T')[0]; }
+    updateOrgDisplay(); computeRisk(); updateFindingSummary(); updateProgress();
+    if (!silent) toast('All data cleared');
+  }
+
+  // ── TOAST ───────────────────────────────────────────────────────────
+  function toast(msg) {
+    const t = document.getElementById('toast'); t.textContent = msg; t.classList.add('show');
+    clearTimeout(t._timer); t._timer = setTimeout(() => t.classList.remove('show'), 2600);
+  }
+
+  // ── ID / INIT ───────────────────────────────────────────────────────
+  function generateId() {
+    const y = new Date().getFullYear(); const r = Math.floor(1000+Math.random()*9000);
+    document.getElementById('assessmentId').textContent = `MDRA-${y}-${r}`;
+  }
+
+  // ════════════════════════════════════════════════════════════════════
+  // DEMO DATA — realistic in-progress assessment of a networked infusion
+  // pump system running EOL Windows, mid-conditional-authorization.
+  // ════════════════════════════════════════════════════════════════════
+  function loadDemo() {
+    const demo = JSON.parse(mdra.demo_json());
+    applyState(demo);
+    switchPhase(1);
+    toast('Demo loaded: Alaris 8015 infusion pump — conditional authorization in review');
+  }
+
+  // ── BOOT ────────────────────────────────────────────────────────────
+  function bootMdra() {
+    generateId();
+    buildPhaseDots();
+    buildChecklists();
+    buildSecDomains();
+    buildRiskMatrix();
+    buildThreatVectors();
+    buildFrameworkTags();
+    buildMonitorGrid();
+    document.getElementById('initDate').value = new Date().toISOString().split('T')[0];
+    document.getElementById('orgName').addEventListener('input', updateOrgDisplay);
+    ['deviceName','manufacturer','facility','connectivity','dataSensitivity','qRequestDate','qStatus','authType','authStatus'].forEach(id => {
+      const el = document.getElementById(id); if (el) el.addEventListener('input', updateProgress);
+    });
+    // recompute risk when flags toggle
+    document.getElementById('cl-flags').addEventListener('change', computeRisk);
+    updateProgress();
+  }
+</script>
+
+<!-- MDRA_WASM -->
+</body>
+</html>

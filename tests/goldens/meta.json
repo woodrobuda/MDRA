@@ -1,0 +1,7 @@
+{
+  "sourceSha256": "92e555354d8ba40cd9659e0b53a0df82baa6756aff1a5b83de96119e92dc50c4",
+  "frozenNow": "2026-06-01T15:04:05.000Z",
+  "timezone": "UTC",
+  "generatedAt": "6/1/2026, 3:04:05 PM",
+  "assertionNote": "Goldens are captured from legacy/mdra-dashboard.html with the clock pinned and toLocaleString pinned."
+}

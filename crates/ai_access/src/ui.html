@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MDRA advisory chat</title>
+<style>
+  body { font-family: "Segoe UI", sans-serif; margin: 0; background: #f4f7f8; color: #1a2434; }
+  header, main { max-width: 44rem; margin: 0 auto; padding: 1rem 1.2rem; }
+  header { background: #0d7c7c; color: #fff; }
+  .banner { background: #fff8e6; border: 1px solid #f5d88a; padding: 0.8rem 1rem; margin: 1rem 0; }
+  label { display: block; margin-top: 0.8rem; font-size: 0.9rem; }
+  input, textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 0.4rem; }
+  button { margin: 0.4rem 0.4rem 0 0; font: inherit; padding: 0.35rem 0.7rem; }
+  pre { white-space: pre-wrap; background: #fff; padding: 0.8rem; border: 1px solid #dce3ed; }
+  .muted { color: #e6f4f4; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>MDRA advisory chat</h1>
+  <p class="muted">Drafts only. A person approves anything that leaves this page. The assessment file is not modified.</p>
+</header>
+<main>
+  <div class="banner">
+    Educational decision-support. Not a regulatory determination, not a certification,
+    and not a substitute for security, clinical, privacy, or legal review.
+    AI is off unless this companion was started with MDRA_AI=on.
+  </div>
+  <label>Access token
+    <input id="token" type="password" autocomplete="off" />
+  </label>
+  <div>
+    <button type="button" data-q="Explain the computed risk from the CIA impacts and the checked flags. Quote the label and the flag count from the facts.">Explain risk</button>
+    <button type="button" data-q="Summarize vendor-response gaps, domain answers that are No, and raised risk flags. Do not add findings that are not in the facts.">Gap summary</button>
+    <button type="button" data-q="Draft a board summary. Mark it as a draft for human approval.">Board draft</button>
+    <button type="button" data-q="Draft a clinical impact note for biomed and clinical engineering. Mark it as a draft for human approval.">Clinical draft</button>
+    <button type="button" data-q="Draft a compliance package note. Mark it as a draft for human approval.">Compliance draft</button>
+    <button type="button" data-q="Draft a SOC view of monitoring and incidents. Mark it as a draft for human approval.">SOC draft</button>
+    <button type="button" data-q="Review POA&amp;M and monitoring: overdue findings, risk-accepted items missing justification, and the reassessment date.">POA&amp;M review</button>
+  </div>
+  <label>Question
+    <textarea id="q" rows="5"></textarea>
+  </label>
+  <button id="send" type="button">Ask</button>
+  <h2>Draft</h2>
+  <p>This text is not part of the assessment until a person copies it into their own record.</p>
+  <pre id="out">No draft yet.</pre>
+</main>
+<script>
+document.querySelectorAll("button[data-q]").forEach((button) => {
+  button.addEventListener("click", () => {
+    document.getElementById("q").value = button.getAttribute("data-q");
+  });
+});
+const out = document.getElementById("out");
+document.getElementById("send").addEventListener("click", async () => {
+  const token = document.getElementById("token").value;
+  const content = document.getElementById("q").value;
+  out.textContent = "Waiting...";
+  const res = await fetch("/api/chat", {
+    method: "POST",
+    headers: {
+      "content-type": "application/json",
+      "authorization": "Bearer " + token
+    },
+    body: JSON.stringify({ messages: [{ role: "user", content }] })
+  });
+  const body = await res.text();
+  out.textContent = res.status + "\n" + body;
+});
+</script>
+</body>
+</html>
