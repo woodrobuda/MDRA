@@ -1,0 +1,16 @@
+{
+  "name": "mdra",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Characterization and parity tests for the Medical Device Risk Assessment dashboard.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "test": "npm run test:char && npm run test:wasm",
+    "test:char": "TZ=UTC node --test tests/characterization/*.test.mjs",
+    "test:wasm": "TZ=UTC node --test tests/parity/*.test.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "25.0.1"
+  }
+}

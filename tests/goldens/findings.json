@@ -1,0 +1,77 @@
+[
+  {
+    "name": "boundaries",
+    "rows": [
+      {
+        "id": "F-001",
+        "desc": "due today",
+        "owner": "A",
+        "due": "2026-06-01",
+        "sev": "low",
+        "status": "open"
+      },
+      {
+        "id": "F-002",
+        "desc": "past open",
+        "owner": "A",
+        "due": "2026-05-31",
+        "sev": "high",
+        "status": "open"
+      },
+      {
+        "id": "F-003",
+        "desc": "past closed",
+        "owner": "A",
+        "due": "2026-05-31",
+        "sev": "high",
+        "status": "closed"
+      },
+      {
+        "id": "F-004",
+        "desc": "past accepted",
+        "owner": "A",
+        "due": "2026-05-31",
+        "sev": "medium",
+        "status": "accepted"
+      },
+      {
+        "id": "F-005",
+        "desc": "no due",
+        "owner": "A",
+        "due": "",
+        "sev": "low",
+        "status": "open"
+      },
+      {
+        "id": "F-006",
+        "desc": "bad due",
+        "owner": "A",
+        "due": "not-a-date",
+        "sev": "low",
+        "status": "inprogress"
+      },
+      {
+        "id": "F-007",
+        "desc": "other status",
+        "owner": "A",
+        "due": "2026-05-31",
+        "sev": "low",
+        "status": "weird"
+      }
+    ],
+    "total": "7",
+    "open": "3",
+    "inprogress": "1",
+    "closed": "3",
+    "overdue": "2"
+  },
+  {
+    "name": "empty",
+    "rows": [],
+    "total": "0",
+    "open": "0",
+    "inprogress": "0",
+    "closed": "0",
+    "overdue": "0"
+  }
+]

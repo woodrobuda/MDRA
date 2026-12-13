@@ -1,0 +1,14 @@
+# Copyright 2026 Roy Woods
+# SPDX-License-Identifier: Apache-2.0
+#
+# cargo-audit configuration. Do not add an id here for a vulnerability that
+# has a fix or for a soundness bug. The entry below is an unmaintained
+# advisory with no patched release.
+
+[advisories]
+ignore = [
+    # rustls-pemfile 2.2.0 is unmaintained (RUSTSEC-2025-0134) and no patched
+    # release exists. reqwest uses it to read PEM when rustls is enabled.
+    # MDRA does not call it. Revisit if the HTTP stack drops the crate.
+    "RUSTSEC-2025-0134",
+]

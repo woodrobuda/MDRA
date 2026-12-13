@@ -1,0 +1,492 @@
+[
+  {
+    "filled": 0,
+    "completed": 0,
+    "pct": 0,
+    "status": "NOT STARTED",
+    "className": "badge badge-blue"
+  },
+  {
+    "filled": 0,
+    "completed": 1,
+    "pct": 10,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 0,
+    "completed": 2,
+    "pct": 20,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 0,
+    "completed": 3,
+    "pct": 30,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 0,
+    "completed": 4,
+    "pct": 40,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 0,
+    "completed": 5,
+    "pct": 50,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 0,
+    "completed": 6,
+    "pct": 60,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 1,
+    "completed": 0,
+    "pct": 4,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 1,
+    "completed": 1,
+    "pct": 14,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 1,
+    "completed": 2,
+    "pct": 24,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 1,
+    "completed": 3,
+    "pct": 34,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 1,
+    "completed": 4,
+    "pct": 44,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 1,
+    "completed": 5,
+    "pct": 54,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 1,
+    "completed": 6,
+    "pct": 64,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 2,
+    "completed": 0,
+    "pct": 9,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 2,
+    "completed": 1,
+    "pct": 19,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 2,
+    "completed": 2,
+    "pct": 29,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 2,
+    "completed": 3,
+    "pct": 39,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 2,
+    "completed": 4,
+    "pct": 49,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 2,
+    "completed": 5,
+    "pct": 59,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 2,
+    "completed": 6,
+    "pct": 69,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 3,
+    "completed": 0,
+    "pct": 13,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 3,
+    "completed": 1,
+    "pct": 23,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 3,
+    "completed": 2,
+    "pct": 33,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 3,
+    "completed": 3,
+    "pct": 43,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 3,
+    "completed": 4,
+    "pct": 53,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 3,
+    "completed": 5,
+    "pct": 63,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 3,
+    "completed": 6,
+    "pct": 73,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 4,
+    "completed": 0,
+    "pct": 18,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 4,
+    "completed": 1,
+    "pct": 28,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 4,
+    "completed": 2,
+    "pct": 38,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 4,
+    "completed": 3,
+    "pct": 48,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 4,
+    "completed": 4,
+    "pct": 58,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 4,
+    "completed": 5,
+    "pct": 68,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 4,
+    "completed": 6,
+    "pct": 78,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 5,
+    "completed": 0,
+    "pct": 22,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 5,
+    "completed": 1,
+    "pct": 32,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 5,
+    "completed": 2,
+    "pct": 42,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 5,
+    "completed": 3,
+    "pct": 52,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 5,
+    "completed": 4,
+    "pct": 62,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 5,
+    "completed": 5,
+    "pct": 72,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 5,
+    "completed": 6,
+    "pct": 82,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 6,
+    "completed": 0,
+    "pct": 27,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 6,
+    "completed": 1,
+    "pct": 37,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 6,
+    "completed": 2,
+    "pct": 47,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 6,
+    "completed": 3,
+    "pct": 57,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 6,
+    "completed": 4,
+    "pct": 67,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 6,
+    "completed": 5,
+    "pct": 77,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 6,
+    "completed": 6,
+    "pct": 87,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 7,
+    "completed": 0,
+    "pct": 31,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 7,
+    "completed": 1,
+    "pct": 41,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 7,
+    "completed": 2,
+    "pct": 51,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 7,
+    "completed": 3,
+    "pct": 61,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 7,
+    "completed": 4,
+    "pct": 71,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 7,
+    "completed": 5,
+    "pct": 81,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 7,
+    "completed": 6,
+    "pct": 91,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 8,
+    "completed": 0,
+    "pct": 36,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 8,
+    "completed": 1,
+    "pct": 46,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 8,
+    "completed": 2,
+    "pct": 56,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 8,
+    "completed": 3,
+    "pct": 66,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 8,
+    "completed": 4,
+    "pct": 76,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 8,
+    "completed": 5,
+    "pct": 86,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 8,
+    "completed": 6,
+    "pct": 96,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 9,
+    "completed": 0,
+    "pct": 40,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 9,
+    "completed": 1,
+    "pct": 50,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 9,
+    "completed": 2,
+    "pct": 60,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 9,
+    "completed": 3,
+    "pct": 70,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 9,
+    "completed": 4,
+    "pct": 80,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 9,
+    "completed": 5,
+    "pct": 90,
+    "status": "IN PROGRESS",
+    "className": "badge badge-amber"
+  },
+  {
+    "filled": 9,
+    "completed": 6,
+    "pct": 100,
+    "status": "COMPLETE",
+    "className": "badge badge-green"
+  }
+]
